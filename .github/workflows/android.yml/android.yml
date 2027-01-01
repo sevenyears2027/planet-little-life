@@ -1,0 +1,40 @@
+
+姓名：构建Star Planet APK
+
+在……之上:
+  workflow_dispatch:
+  推:
+
+招聘:
+  建立:
+    run-on: 优酷最新版本
+
+    步骤:
+      - 姓名查看来源
+        标签的使用
+
+      - 姓名：设置Java
+        uses：操作/设置-java@v4
+        和……一起:
+分布：temurin
+java版: '17'
+
+      - 姓名：设置渐变
+用途：gradle/操作/设置-Gradle@v4
+        和……一起:
+          gradle-version: '8.9'
+
+      - 姓名: 摘录 安卓项目
+        跑: |
+mkdir-p源
+解压缩-q./*.zip-d源
+
+      - 姓名：构建安装包
+        跑没有任何的
+
+      - 姓名：上传安装包
+uses：操作/上载工件@v4
+        和……一起:
+          姓名星球之星
+路径：source/StarPlanet/app/build/outputs/apk/debug/*.APK
+if-no-file-found错误：
